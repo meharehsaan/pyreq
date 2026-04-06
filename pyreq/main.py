@@ -3,8 +3,8 @@ import ast
 import sys
 import argparse
 import subprocess
-from utils import *
 from pathlib import Path
+from pyreq.utils import *
 from typing import Optional
 
 
