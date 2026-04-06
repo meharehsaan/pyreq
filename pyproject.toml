@@ -9,6 +9,10 @@ description = "Generate a minimal requirements.txt from your project's actual im
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.9"
+authors = [
+    {name = "Ehsaan Mehar"},
+    {email = "ehsmehar@gmail.com"}
+]
 keywords = ["requirements", "pip", "imports", "dependencies", "packaging"]
 
 classifiers = [
