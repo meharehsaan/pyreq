@@ -89,7 +89,7 @@ python main.py --project ./myapp --output ./myapp/requirements.txt
 | Flag | Short | Description |
 |---|---|---|
 | `--project PATH` | `-p` | **(Required)** Root directory of your project |
-| `--pip-freeze FILE` | `-f` | Path to pip freeze file, `-` for stdin, or omit to run live |
+| `--pip-freeze FILE` | `-f` | Path to pip freeze file, or omit to run live |
 | `--output FILE` | `-o` | Output path (default: `<project>/requirements.txt`) |
 | `--quiet` | `-q` | Suppress the local-modules and unresolved-imports lists |
 
