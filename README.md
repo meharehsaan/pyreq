@@ -161,9 +161,6 @@ KNOWN_ALIASES: dict[str, str] = {
 
 Pull requests are welcome! Some ideas for contributions:
 
-- Support for `pyproject.toml` or `setup.cfg` output formats
-- A `--dry-run` flag that prints without writing
-- Support for scanning Jupyter notebooks (`.ipynb`)
 - Auto-detection of commonly confused package name pairs
 
 
