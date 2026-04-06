@@ -1,6 +1,10 @@
 import sys
 
 
+# need to skip these dir's
+SKIP_DIRS = {"venv", ".venv", "env", ".env", "site-packages", "__pycache__"}
+
+
 # Many packages expose a top-level module with a different name.
 # Add known mappings here:  import_name -> package_name (lowercase, underscored)
 KNOWN_ALIASES: dict[str, str] = {
