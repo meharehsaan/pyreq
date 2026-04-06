@@ -5,6 +5,8 @@ __pycache__/
 
 tmp/
 temp/
+build/
+*egg-info
 
 # Compiled Java class files
 *.class
